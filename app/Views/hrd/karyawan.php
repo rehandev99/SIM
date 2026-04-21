@@ -1,4 +1,4 @@
-<?= $this->extend('layout/template') ?>
+<?= $this->extend('layouts/main') ?>
 
 <?= $this->section('css') ?>
 <style>
@@ -19,7 +19,7 @@
 .page-title   { font-size:1.4rem; font-weight:700; color:#e2e8f0; display:flex; align-items:center; gap:10px; }
 .page-title i { color:var(--accent); }
 .page-subtitle{ font-size:.8rem; color:var(--text-muted); margin-top:2px; }
->>>>>>> 29afb33a6fa63499f8672d9c50f6e99f82751a15
+
 
 .table-card { background:#0f172a; border:1px solid var(--border); border-radius:14px; overflow:hidden; margin-bottom:20px; }
 .table-card-header { padding:16px 20px; border-bottom:1px solid var(--border); display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
